@@ -16,10 +16,19 @@
   </p>
 </p>
 
-<p align="center">
-  <img src="images/briefing.png" alt="A daily briefing delivered in Telegram, 2 May 2026" width="360"><br>
-  <sub>A morning briefing in Telegram, May 2026, under the earlier "Eight" branding.</sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="images/briefing.png" alt="A daily briefing delivered in Telegram, 2 May 2026" width="320"><br>
+      <sub>A morning briefing, May 2026</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="images/search.png" alt="Searching the knowledge base and saving a note in Telegram, March 2026" width="320"><br>
+      <sub>Searching the archive and saving a note, from the March 2026 prototype</sub>
+    </td>
+  </tr>
+</table>
+<p align="center"><sub>Both shown under the earlier "Eight" branding.</sub></p>
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
